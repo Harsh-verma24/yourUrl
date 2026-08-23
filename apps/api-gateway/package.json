@@ -1,0 +1,21 @@
+{
+  "name": "@yoururl/api-gateway",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/index.ts",
+    "check-types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.12"
+  },
+  "dependencies": {
+    "@yoururl/auth": "*",
+    "@yoururl/db": "*",
+    "better-auth": "^1.7.1",
+    "express": "^5.2.1"
+  }
+}
