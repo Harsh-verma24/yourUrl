@@ -10,7 +10,8 @@
   "dependencies": {
     "@yoururl/db": "*",
     "@yoururl/queue": "*",
-    "bullmq": "^6.2.0"
+    "bullmq": "^6.2.0",
+    "simple-git": "^3.36.0"
   },
   "devDependencies": {
     "@types/node": "^26.2.0",
